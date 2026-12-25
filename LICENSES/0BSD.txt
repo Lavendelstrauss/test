@@ -1,6 +1,6 @@
 BSD Zero Clause License
 
-Copyright (c) 1998 Masami.H.M (MINASE Masami)
+Copyright (c) 1998 Masami.H (Masami.H.M / MINASE Masami)
 
 Permission to use, copy, modify, and/or distribute this software for any
 purpose with or without fee is hereby granted.
